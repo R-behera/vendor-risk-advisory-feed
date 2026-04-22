@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "Open source vulnerability DB and triage service.",
+    "nameWithOwner": "google/osv.dev",
+    "stargazerCount": 2606,
+    "updatedAt": "2026-04-22T16:59:06Z",
+    "url": "https://github.com/google/osv.dev"
+  },
+  "issues": [
+    {
+      "number": 5278,
+      "title": "[datasource] Add GitroomHQ datasource",
+      "url": "https://github.com/google/osv.dev/issues/5278"
+    },
+    {
+      "number": 5262,
+      "title": "CORS headers not present on API requests that 404 and maybe 5xx",
+      "url": "https://github.com/google/osv.dev/issues/5262"
+    },
+    {
+      "number": 5230,
+      "title": "GIT ecosystem: digit-free version strings fuzzy-match digit-free tags",
+      "url": "https://github.com/google/osv.dev/issues/5230"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 5277,
+      "title": "chore(deps): bump poetry from 2.3.3 to 2.3.4 in /docker/poetry in the pip group across 1 directory",
+      "url": "https://github.com/google/osv.dev/pull/5277"
+    },
+    {
+      "number": 5276,
+      "title": "feat: Agent skill to help dependency reviews",
+      "url": "https://github.com/google/osv.dev/pull/5276"
+    },
+    {
+      "number": 5275,
+      "title": "feat: begin laying out things for go worker",
+      "url": "https://github.com/google/osv.dev/pull/5275"
+    }
+  ]
+}
